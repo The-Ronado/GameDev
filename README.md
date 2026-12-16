@@ -26,7 +26,14 @@ Click to shoot
 2. -2 Rocks of seceen
 3. +1 Bullet
 
-## My Chosen Additional Systems
-- Boss
-- Game-over screen
+### Group Project
+
+![Group Project](https://github.com/theronadok-afk/GameDev/blob/main/images/spacegame.png?raw=true)
+
+[Link for Source Code](https://github.com/thomasthetincan010/gamedevgroupProject/tree/main/src/AlchemistsCrypt)
+
+## Game Overview
+survive the enemy and get score use the score to get upgrades to help you live
+
+
 
