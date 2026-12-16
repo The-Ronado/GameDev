@@ -28,7 +28,7 @@ Click to shoot
 
 ### Group Project
 
-![Group Project](https://github.com/theronadok-afk/GameDev/blob/main/images/spacegame.png?raw=true)
+![Group Project](GroupProjectRunning.png)
 
 [Link for Source Code](https://github.com/thomasthetincan010/gamedevgroupProject/tree/main/src/AlchemistsCrypt)
 
