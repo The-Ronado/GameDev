@@ -28,7 +28,7 @@ Click to shoot
 
 ### Group Project
 
-![Group Project](GroupProjectRunning.png)
+![Group Project](https://github.com/The-Ronado/GameDev/blob/main/images/GroupProjectRunning.png?raw=true)
 
 [Link for Source Code](https://github.com/thomasthetincan010/gamedevgroupProject/tree/main/src/AlchemistsCrypt)
 
